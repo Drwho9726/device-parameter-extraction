@@ -1,0 +1,14 @@
+{
+  "injected": {
+    "mu_cm2_Vs": 20.0,
+    "vth_V": 0.7,
+    "rc_ohm": 200000.0
+  },
+  "recovered": {
+    "mu_cm2_Vs": 20.052,
+    "vth_V": 0.7015,
+    "rc_ohm": 201186.9,
+    "on_off_ratio": 1109000.0
+  },
+  "model": "long-channel square law + series Rc; synthetic, 0.5% sat / 0.1% linear noise"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "device-parameter-extraction: MOSFET mobility, threshold, on/off and contact-resistance extraction toolkit",
+  "description": "Saturation sqrt-fit mobility/Vth, on/off ratio, linear-region R_tot vs 1/(Vgs-Vth) contact-resistance trend. Demonstration on synthetic long-channel data with known series resistance; no measured device data included.",
+  "creators": [
+    {
+      "name": "Drwho9726"
+    }
+  ],
+  "license": {
+    "id": "MIT"
+  },
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "MOSFET",
+    "mobility extraction",
+    "threshold voltage",
+    "contact resistance",
+    "on/off ratio",
+    "characterization"
+  ],
+  "notes": "All results are synthetic. No measured device data, hardware validation or unauthorized third-party data are included."
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "device-parameter-extraction: MOSFET mobility, threshold, on/off and contact-resistance extraction toolkit"
+authors:
+  - family-names: "Drwho9726"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/Drwho9726/device-parameter-extraction"

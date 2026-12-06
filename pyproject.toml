@@ -1,0 +1,20 @@
+[project]
+name = "device-parameter-extraction"
+version = "0.1.0"
+description = "device-parameter-extraction: MOSFET mobility, threshold, on/off and contact-resistance extraction toolkit"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Drwho9726" }]
+dependencies = ["numpy>=1.24"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
