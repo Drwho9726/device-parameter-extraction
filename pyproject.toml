@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "device-parameter-extraction: MOSFET mobility, threshold, on/off and contact-resistance extraction toolkit"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Drwho9726" }]
 dependencies = ["numpy>=1.24"]
 

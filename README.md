@@ -36,7 +36,7 @@ pytest -q
 
 ## License
 
-MIT. Archive releases on Zenodo for a citable DOI (see `.zenodo.json`).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). Archive releases on Zenodo for a citable DOI (see `.zenodo.json`).
 
 ## Repository layout
 
