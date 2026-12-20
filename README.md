@@ -1,5 +1,7 @@
 # device-parameter-extraction
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 MOSFET parameter extraction toolkit: saturation-fit mobility & threshold voltage, on/off ratio, contact-resistance trend. 器件参数提取工具链：饱和区拟合迁移率/阈值电压、开关比、接触电阻趋势。
 
 MOSFET parameter extraction toolkit with reproducible synthetic demonstrations. 器件参数提取工具链，含可复现的合成数据演示；演示数据为合成数据，不包含实测器件数据。
